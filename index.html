@@ -379,73 +379,42 @@
 </section>
 
 <!-- CONTACT -->
-<!-- CONTACT -->
 <section id="contact">
   <div class="sec-hdr reveal">
     <span class="sec-num">04.</span>
     <h2 class="sec-title">CONTACT</h2>
     <div class="sec-line"></div>
   </div>
-
   <div class="contact-wrap">
-
-    <!-- LEFT SIDE -->
-    <div class="contact-info">
+    <div class="contact-info reveal">
       <h3>Let's Build Something Together</h3>
-      <p>
-        Whether you have a DevOps/Cloud opportunity, a project to collaborate on,
-        or just want to talk tech — my inbox is always open.
-      </p>
-
-      <div class="c-detail"><i class="fas fa-envelope"></i> santoshraj.nic@gmail.com</div>
-      <div class="c-detail"><i class="fas fa-phone"></i> +91 7074861365</div>
-      <div class="c-detail"><i class="fas fa-map-marker-alt"></i> Noida, Uttar Pradesh, India</div>
-      <div class="c-detail"><i class="fab fa-linkedin"></i> 
-        <a href="https://linkedin.com/in/santosh-kumar-giri" target="_blank">
-          linkedin.com/in/santosh-kumar-giri
-        </a>
-      </div>
-      <div class="c-detail"><i class="fab fa-github"></i> 
-        <a href="https://github.com/SantoshKumarGiri" target="_blank">
-          github.com/SantoshKumarGiri
-        </a>
-      </div>
-      <div class="c-detail"><i class="fab fa-medium"></i> 
-        <a href="https://medium.com/@santoshraj.nic" target="_blank">
-          medium.com/@santoshraj.nic
-        </a>
-      </div>
+      <p>Whether you have a DevOps/Cloud opportunity, a project to collaborate on, or just want to talk tech — my inbox is always open.</p>
+      <div class="c-detail"><i class="fas fa-envelope"></i><a href="/cdn-cgi/l/email-protection#0d7e6c6379627e657f6c672363646e4d6a606c6461236e6260"><span class="__cf_email__" data-cfemail="2a594b445e455942584b40044443496a4d474b434604494547">[email&#160;protected]</span></a></div>
+      <div class="c-detail"><i class="fas fa-phone"></i>+91 7074861365</div>
+      <div class="c-detail"><i class="fas fa-map-marker-alt"></i>Noida, Uttar Pradesh, India</div>
+      <div class="c-detail"><i class="fab fa-linkedin"></i><a href="https://linkedin.com/in/santosh-kumar-giri-955609142" target="_blank">linkedin.com/in/santosh-kumar-giri</a></div>
+      <div class="c-detail"><i class="fab fa-github"></i><a href="https://github.com/SantoshKumarGiri" target="_blank">github.com/SantoshKumarGiri</a></div>
+      <div class="c-detail"><i class="fab fa-medium"></i><a href="https://medium.com/@santoshraj.nic" target="_blank">medium.com/@santoshraj.nic</a></div>
     </div>
-
-    <!-- RIGHT SIDE (FORM UPDATED) -->
-    <form class="c-form" action="https://formsubmit.co/santoshraj.nic@gmail.com" method="POST">
-
-      <!-- Hidden settings -->
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_subject" value="New Portfolio Message">
-      <input type="hidden" name="_template" value="table">
-
+    <form class="c-form reveal" id="c-form" action="https://formspree.io/f/xjgpywvp" method="POST">
+      <input type="hidden" name="_subject" value="New Portfolio Message — Santosh Kumar Giri"/>
       <div class="f-group">
         <label>NAME</label>
-        <input type="text" name="name" placeholder="John Doe" required>
+        <input type="text" name="name" placeholder="John Doe" required/>
       </div>
-
       <div class="f-group">
         <label>EMAIL</label>
-        <input type="email" name="email" placeholder="john@example.com" required>
+        <input type="email" name="email" placeholder="john@example.com" required/>
       </div>
-
       <div class="f-group">
         <label>MESSAGE</label>
         <textarea name="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
       </div>
-
-      <button type="submit" class="btn btn-p">
+      <button type="submit" class="btn btn-p" style="width:fit-content">
         <i class="fas fa-paper-plane"></i> SEND MESSAGE
       </button>
-
+      <div class="f-status" id="f-status"></div>
     </form>
-
   </div>
 </section>
 
@@ -455,12 +424,12 @@
     <a href="https://github.com/SantoshKumarGiri" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
     <a href="https://linkedin.com/in/santosh-kumar-giri-955609142" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
     <a href="https://medium.com/@santoshraj.nic" target="_blank" title="Medium"><i class="fab fa-medium"></i></a>
-    <a href="mailto:santoshraj.nic@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+    <a href="/cdn-cgi/l/email-protection#8cffede2f8e3ffe4feede6a2e2e5efccebe1ede5e0a2efe3e1" title="Email"><i class="fas fa-envelope"></i></a>
   </div>
   <p class="copy">DESIGNED &amp; BUILT BY <span>SANTOSH KUMAR GIRI</span> — 2025</p>
 </footer>
 
-<script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
 // CURSOR
 const cur=document.getElementById('cur'),ring=document.getElementById('cur-ring');
 let mx=0,my=0,rx=0,ry=0;
@@ -518,12 +487,4 @@ document.getElementById('c-form').addEventListener('submit',async e=>{
 });
 
 // ACTIVE NAV
-const secs=document.querySelectorAll('section[id]');
-window.addEventListener('scroll',()=>{
-  let cur='';
-  secs.forEach(s=>{if(window.scrollY>=s.offsetTop-100)cur=s.getAttribute('id');});
-  document.querySelectorAll('.nav-links a').forEach(a=>{a.style.color=a.getAttribute('href')==='#'+cur?'var(--cyan)':'';});
-});
-</script>
-</body>
-</html>
+const secs=document.querySelectorAll('secti
